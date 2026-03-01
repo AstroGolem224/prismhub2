@@ -1,0 +1,322 @@
+{
+    "project": {
+      "name": "Mevolut Fintech Dashboard",
+      "description": "Modern financial dashboard with transaction tracking, card management, and analytics",
+      "darkModeDefault": true
+    },
+    
+    "colorPalette": {
+      "primary": {
+        "50": "#f0fdf4",
+        "100": "#dcfce7",
+        "200": "#bbf7d0",
+        "300": "#86efac",
+        "400": "#4ade80",
+        "500": "#22c55e",
+        "600": "#16a34a",
+        "700": "#15803d",
+        "800": "#166534",
+        "900": "#145231",
+        "950": "#051e11",
+        "accent": "#ccff00" // Bright lime accent for CTAs and highlights
+      },
+      "secondary": {
+        "50": "#f5f3ff",
+        "100": "#ede9fe",
+        "200": "#ddd6fe",
+        "300": "#c4b5fd",
+        "400": "#a78bfa",
+        "500": "#a855f7",
+        "600": "#9333ea",
+        "700": "#7e22ce",
+        "800": "#6b21a8",
+        "900": "#581c87",
+        "950": "#3f0f5c"
+      },
+      "grays": {
+        "darkBg": "#1a1a1a", // Main background
+        "darkCard": "#2a2a2a", // Card backgrounds
+        "darkBorder": "#3a3a3a", // Borders & dividers
+        "darkText": "#e5e5e5", // Primary text
+        "darkTextSecondary": "#a3a3a3", // Secondary text
+        "lightBg": "#ffffff",
+        "lightCard": "#f8f8f8",
+        "lightBorder": "#e0e0e0",
+        "lightText": "#1a1a1a",
+        "lightTextSecondary": "#666666"
+      },
+      "status": {
+        "success": "#10b981", // Green
+        "processing": "#3b82f6", // Blue
+        "failed": "#ef4444", // Red
+        "pending": "#f59e0b" // Amber
+      },
+      "chart": {
+        "primary": "#ccff00",
+        "secondary": "#a855f7",
+        "background": "rgba(0, 0, 0, 0.3)"
+      }
+    },
+  
+    "typography": {
+      "fonts": {
+        "body": "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "mono": "'JetBrains Mono', 'Courier New', monospace"
+      },
+      "sizes": {
+        "xs": "12px",
+        "sm": "14px",
+        "base": "16px",
+        "lg": "18px",
+        "xl": "20px",
+        "2xl": "24px",
+        "3xl": "30px"
+      },
+      "weights": {
+        "regular": 400,
+        "medium": 500,
+        "semibold": 600,
+        "bold": 700
+      },
+      "lineHeight": {
+        "tight": 1.2,
+        "normal": 1.5,
+        "relaxed": 1.75
+      }
+    },
+  
+    "spacing": {
+      "unit": "4px",
+      "scale": [
+        "0", "4px", "8px", "12px", "16px", "20px", "24px", "32px", "40px", "48px", "64px"
+      ]
+    },
+  
+    "layout": {
+      "sidebar": {
+        "width": {
+          "collapsed": "60px",
+          "expanded": "180px"
+        },
+        "zIndex": 40,
+        "darkBg": "#1a1a1a",
+        "lightBg": "#f8f8f8",
+        "border": "1px solid var(--color-border)"
+      },
+      "header": {
+        "height": "56px",
+        "padding": "12px 24px",
+        "zIndex": 30,
+        "darkBg": "#1a1a1a",
+        "lightBg": "#ffffff",
+        "borderBottom": "1px solid var(--color-border)"
+      },
+      "mainContent": {
+        "padding": "24px",
+        "maxWidth": "1440px",
+        "margin": "0 auto"
+      }
+    },
+  
+    "components": {
+      "card": {
+        "padding": "16px",
+        "borderRadius": "12px",
+        "border": "1px solid var(--color-border)",
+        "boxShadow": "0 1px 3px rgba(0, 0, 0, 0.1)",
+        "darkBg": "#2a2a2a",
+        "lightBg": "#ffffff",
+        "transition": "all 250ms ease"
+      },
+      "metric": {
+        "variants": {
+          "primary": {
+            "label": "12px, semibold, secondary text",
+            "value": "28px, bold, primary text",
+            "subtitle": "12px, regular, secondary text"
+          },
+          "secondary": {
+            "label": "14px, medium, secondary text",
+            "value": "20px, semibold, primary text"
+          }
+        }
+      },
+      "button": {
+        "primary": {
+          "padding": "10px 16px",
+          "borderRadius": "8px",
+          "fontSize": "14px",
+          "fontWeight": 600,
+          "bg": "var(--primary-400)",
+          "textColor": "#000000",
+          "hover": "var(--primary-500)",
+          "active": "var(--primary-600)",
+          "disabled": "var(--gray-300)"
+        },
+        "accent": {
+          "padding": "8px 16px",
+          "borderRadius": "6px",
+          "fontSize": "13px",
+          "fontWeight": 600,
+          "bg": "#ccff00",
+          "textColor": "#000000",
+          "hover": "#b8e600",
+          "transition": "background 150ms ease"
+        },
+        "secondary": {
+          "padding": "10px 16px",
+          "borderRadius": "8px",
+          "border": "1px solid var(--color-border)",
+          "bg": "transparent",
+          "textColor": "var(--primary-text)",
+          "hover": "var(--color-border)"
+        },
+        "icon": {
+          "size": "24px",
+          "padding": "8px",
+          "borderRadius": "6px",
+          "cursor": "pointer"
+        }
+      },
+      "input": {
+        "padding": "10px 12px",
+        "borderRadius": "8px",
+        "border": "1px solid var(--color-border)",
+        "fontSize": "14px",
+        "bg": "var(--color-card)",
+        "textColor": "var(--primary-text)",
+        "placeholder": "var(--color-text-secondary)",
+        "focus": "border-color: var(--primary-500); outline: none; box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.1)"
+      },
+      "badge": {
+        "padding": "4px 8px",
+        "borderRadius": "4px",
+        "fontSize": "12px",
+        "fontWeight": 600,
+        "variants": {
+          "success": "bg: var(--status-success), color: white",
+          "failed": "bg: var(--status-failed), color: white",
+          "processing": "bg: var(--status-processing), color: white",
+          "default": "bg: var(--color-border), color: var(--primary-text)"
+        }
+      },
+      "modal": {
+        "overlay": "backdrop-filter: blur(4px); background: rgba(0, 0, 0, 0.5)",
+        "content": {
+          "borderRadius": "12px",
+          "padding": "24px",
+          "bg": "var(--color-card)",
+          "minWidth": "360px",
+          "boxShadow": "0 20px 25px rgba(0, 0, 0, 0.2)"
+        },
+        "closeButton": {
+          "position": "absolute top-4 right-4",
+          "size": "24px",
+          "cursor": "pointer"
+        }
+      },
+      "table": {
+        "headerBg": "rgba(0, 0, 0, 0.05) dark:rgba(255, 255, 255, 0.03)",
+        "headerText": "12px, semibold, secondary",
+        "rowPadding": "12px 16px",
+        "rowBorder": "1px solid var(--color-border)",
+        "hoverBg": "rgba(34, 197, 94, 0.05)",
+        "rowHeight": "44px"
+      },
+      "chart": {
+        "containerBg": "#1a1a1a dark:#1a1a1a",
+        "gridColor": "rgba(255, 255, 255, 0.05)",
+        "barBg": "#ccff00",
+        "barBgSecondary": "rgba(168, 85, 247, 0.3)",
+        "tooltipBg": "rgba(0, 0, 0, 0.8)",
+        "tooltipText": "#ffffff"
+      }
+    },
+  
+    "responsiveBreakpoints": {
+      "sm": {
+        "breakpoint": "640px",
+        "sidebarVisible": false,
+        "columnLayout": 1,
+        "cardPadding": "12px",
+        "contentPadding": "12px",
+        "fontSize": {
+          "metric": "20px",
+          "label": "12px"
+        }
+      },
+      "md": {
+        "breakpoint": "768px",
+        "sidebarVisible": true,
+        "sidebarCollapsed": true,
+        "columnLayout": 2,
+        "cardPadding": "14px",
+        "contentPadding": "16px"
+      },
+      "lg": {
+        "breakpoint": "1024px",
+        "sidebarExpanded": true,
+        "columnLayout": 2,
+        "cardPadding": "16px",
+        "contentPadding": "20px"
+      },
+      "xl": {
+        "breakpoint": "1280px",
+        "columnLayout": 3,
+        "cardPadding": "16px",
+        "contentPadding": "24px",
+        "maxContentWidth": "1200px"
+      },
+      "2xl": {
+        "breakpoint": "1536px",
+        "columnLayout": 4,
+        "cardPadding": "16px",
+        "contentPadding": "32px",
+        "maxContentWidth": "1400px"
+      }
+    },
+  
+    "designAuditFindings": {
+      "strengths": [
+        "Strong visual hierarchy with metric-focused layout",
+        "Effective use of lime accent (#ccff00) for CTAs draws attention",
+        "Clean card-based system with consistent spacing",
+        "Status badges with clear color coding",
+        "Good contrast ratios in dark mode"
+      ],
+      "improvements": [
+        {
+          "issue": "Sidebar navigation lacks clear active state indicator",
+          "recommendation": "Add left border accent (4px, primary color) to active menu item"
+        },
+        {
+          "issue": "Modal dialog (Upgrade Pro) could have higher visual weight",
+          "recommendation": "Strengthen border (2px primary) or add subtle gradient background"
+        },
+        {
+          "issue": "Chart visualization uses 3 colors but hierarchy unclear",
+          "recommendation": "Consolidate to primary + secondary, use opacity for tertiary data"
+        },
+        {
+          "issue": "Pagination at bottom lacks clear focus state",
+          "recommendation": "Add ring-focus (2px primary, offset 2px) to page number buttons"
+        },
+        {
+          "issue": "Search inputs across UI lack consistent styling",
+          "recommendation": "Standardize all search inputs with left-side magnifying glass icon, consistent placeholder"
+        },
+        {
+          "issue": "Transaction table lacks row-hover feedback in mobile view",
+          "recommendation": "Add subtle background highlight on hover (primary with 0.05 opacity)"
+        },
+        {
+          "issue": "Accessibility: Color-only status indicators",
+          "recommendation": "Add subtle icons or text labels alongside status badges"
+        },
+        {
+          "issue": "Spacing inconsistency between card titles and content",
+          "recommendation": "Standardize 16px gap between all card sections"
+        }
+      ]
+    }
+  }
